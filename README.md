@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Vedanshi Bhoj! 👋
 
-<!--
-**vedanshibhoj95-arch/vedanshibhoj95-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Scientist | Machine Learning Engineer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Sc. student passionate about Data Science, Artificial Intelligence and Machine Learning.
+
+## 🚀 About Me
+- 🎓 B.Sc. Student
+- 🌱 Currently learning Python and Machine Learning.
+- 💻 Interested in Data Science and Deep Learning.
+- 🎯 Aspiring Data Scientist / ML Engineer.
+- 🤝 Open to internship and learning opportunities.
+
+## 🛠️ Technical Skills
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- SQL
+- Machine Learning
+
+## 📂 My Projects
+
+### Web Traffic Analysis
+- Analyzed website traffic and user behaviour.
+- Tools: Python, Pandas, NumPy, Matplotlib and Seaborn.
+
+## 🌐 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/vedanshi-bhoj-0abb893b0
+
+---
+⭐ Thanks for visiting my profile!
