@@ -23,10 +23,7 @@ I'm a B.Sc. student passionate about Data Science, Artificial Intelligence and M
 - Machine Learning
 
 ## 📂 My Projects
-
-### Web Traffic Analysis
-- Analyzed website traffic and user behaviour.
-- Tools: Python, Pandas, NumPy, Matplotlib and Seaborn.
+### 📊 [Web Traffic Analysis](https://github.com/vedanshibhoj95-arch/Web-Traffic-analysis)
 
 ## 🌐 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/vedanshi-bhoj-0abb893b0
